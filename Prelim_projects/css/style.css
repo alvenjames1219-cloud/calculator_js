@@ -16,14 +16,14 @@ body{
 label{
     display:block;
     margin-bottom:5px;
-    color:#555;
+    color:#011108;
 }
 .put-in{
     margin-bottom:15px;
 }
 input[type="text"]{
     width:calc(100%-22px);
-    border: 1px solid #555;
+    border: 1px solid #046836;
     padding:10px;
     border-radius: 10px;
 }
